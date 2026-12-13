@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M&amp;A・資本業務提携のご相談 | Confidence Games</title>
+<meta name="description" content="コンフィデンス・インターワークスは、ゲーム・エンタメ業界の人材派遣から事業を広げ、2023年からは合併と株式取得で5件のグループインを行ってきました。株式譲渡・事業承継・資本業務提携のご相談を承ります。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Roboto+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #11106a;        /* 見出し・主ボタン */
+    --ink: #0f1f3d;         /* グラフ・濃紺 */
+    --blue: #1d57c4;        /* アクセント */
+    --blue-2: #2a7fcf;
+    --text: #333;
+    --muted: #666;
+    --line: #e4e0d6;
+    --cream: #faf8f3;       /* 基本背景 */
+    --cream-2: #f2f0e8;
+    --sky: #f3f6fb;         /* シナジー/グラフ背景 */
+    --sky-2: #e8effa;
+    --white: #fff;
+    --mono: "Roboto Mono", ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+    color: var(--text);
+    background: var(--cream);
+    line-height: 1.9;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 32px; }
+  h2.sec-title {
+    font-weight: 900; color: var(--navy);
+    font-size: clamp(26px, 3.2vw, 34px); line-height: 1.4;
+    margin: 0 0 10px; letter-spacing: .02em;
+  }
+  .sec-lead { margin: 0 0 40px; color: var(--muted); font-size: 14px; }
+  section { padding: 80px 0; }
+
+  /* ---------- Header ---------- */
+  .site-header { background: var(--white); border-bottom: 1px solid var(--line); }
+  .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; max-width: 1280px; }
+  .logo { display: flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 700; color: var(--ink); font-size: 17px; }
+  .logo svg { width: 22px; height: 22px; }
+  .gnav { display: flex; gap: 22px; font-size: 12.5px; font-weight: 700; }
+  .gnav a { text-decoration: none; color: var(--ink); }
+  .gnav a:hover { color: var(--blue); }
+  @media (max-width: 900px) { .gnav { display: none; } }
+
+  .breadcrumb { font-size: 11px; color: var(--muted); padding-top: 16px; }
+  .breadcrumb a { text-decoration: none; }
+  .breadcrumb span { margin: 0 8px; }
+
+  /* ---------- ① Hero ---------- */
+  .hero { padding: 56px 0 0; }
+  .hero h1 {
+    font-weight: 900; color: var(--navy); font-style: italic;
+    font-size: clamp(28px, 4vw, 40px); line-height: 1.5; margin: 0 0 24px; letter-spacing: .04em;
+  }
+  .hero p { max-width: 620px; font-size: 14px; margin: 0 0 32px; }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    padding: 14px 22px; border-radius: 4px; font-weight: 700; font-size: 13px;
+    text-decoration: none; border: 1px solid var(--navy); transition: .2s;
+  }
+  .btn-primary { background: var(--navy); color: var(--white); }
+  .btn-primary:hover { background: #26258f; }
+  .btn-outline { background: var(--white); color: var(--navy); }
+  .btn-outline:hover { background: var(--cream-2); }
+  .hero-facts {
+    margin-top: 56px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding: 22px 0;
+  }
+  .hero-facts dt { font-size: 11px; font-weight: 700; color: var(--ink); }
+  .hero-facts dd { margin: 4px 0 0; font-size: 13px; font-weight: 700; color: var(--ink); line-height: 1.7; }
+  @media (max-width: 720px) { .hero-facts { grid-template-columns: 1fr; } }
+
+  /* ---------- ② Areas ---------- */
+  .areas table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  .areas th {
+    text-align: left; font-size: 13px; color: var(--ink); font-weight: 700;
+    padding: 12px 16px 14px 0; border-bottom: 1px solid #555;
+  }
+  .areas td { vertical-align: top; padding: 22px 16px 22px 0; border-bottom: 1px solid var(--line); }
+  .areas td:first-child { font-weight: 700; color: var(--navy); width: 26%; }
+  .areas td:nth-child(2) { width: 28%; }
+  .areas td:nth-child(3) { width: 28%; }
+  @media (max-width: 760px) {
+    .areas thead { display: none; }
+    .areas tr, .areas td { display: block; width: 100% !important; }
+    .areas td { border: 0; padding: 4px 0; }
+    .areas td:first-child { padding-top: 22px; font-size: 15px; }
+    .areas tr { border-bottom: 1px solid var(--line); padding-bottom: 18px; }
+    .areas td[data-label]::before { content: attr(data-label); display: block; font-size: 11px; font-weight: 700; color: var(--muted); }
+  }
+
+  /* ---------- ③ Synergy ---------- */
+  .synergy { background: var(--sky); text-align: center; }
+  .synergy h2.sec-title { color: var(--ink); }
+  .synergy .sec-lead { max-width: 620px; margin-left: auto; margin-right: auto; }
+  .syn-grid { display: grid; grid-template-columns: 1fr 220px 1fr; gap: 28px; align-items: center; text-align: left; }
+  .syn-col h3 { margin: 0 0 14px; }
+  .pill { display: inline-block; font-size: 12px; font-weight: 700; padding: 3px 16px; border-radius: 999px; color: #fff; }
+  .pill-ink { background: var(--ink); }
+  .pill-blue { background: var(--blue); }
+  .syn-col.right h3 { text-align: center; }
+  .syn-card {
+    width: 100%; text-align: left; font: inherit; cursor: pointer;
+    background: var(--white); border: 1px solid #dfe4ee; border-radius: 8px;
+    padding: 14px 16px; margin-bottom: 14px; display: block; transition: .2s;
+    box-shadow: 0 1px 2px rgba(15,31,61,.04);
+  }
+  .syn-card:hover { border-color: #9fb4de; }
+  .syn-card.is-active { background: var(--sky-2); border-color: var(--blue); box-shadow: 0 0 0 1px var(--blue) inset; }
+  .syn-card .tag { font-family: var(--mono); font-size: 10.5px; color: var(--blue); letter-spacing: .04em; }
+  .syn-card .tag b { font-family: "Noto Sans JP", sans-serif; }
+  .syn-card .ttl { font-weight: 700; color: var(--ink); font-size: 14px; line-height: 1.5; margin: 2px 0 4px; }
+  .syn-card .desc { font-size: 12px; color: var(--muted); line-height: 1.7; }
+  .syn-core { position: relative; display: flex; align-items: center; justify-content: center; }
+  .syn-core::before, .syn-core::after { content: ""; position: absolute; top: 50%; width: 24px; border-top: 1px solid #8a94a8; }
+  .syn-core::before { left: -28px; } .syn-core::after { right: -28px; }
+  .core-circle {
+    width: 200px; height: 200px; border-radius: 50%;
+    background: radial-gradient(circle at 40% 30%, #2a5fc0, #0f2a6b 70%);
+    color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; box-shadow: 0 0 0 10px rgba(29,87,196,.08), 0 12px 30px rgba(15,31,61,.25);
+  }
+  .core-circle small { font-family: var(--mono); font-size: 9px; letter-spacing: .16em; opacity: .8; }
+  .core-circle strong { font-size: 18px; line-height: 1.4; margin: 6px 0 4px; }
+  .core-circle span { font-size: 11px; opacity: .9; }
+  @media (max-width: 900px) {
+    .syn-grid { grid-template-columns: 1fr; }
+    .syn-core { order: -1; }
+    .syn-core::before, .syn-core::after { display: none; }
+  }
+
+  /* ---------- ④ Group-in record ---------- */
+  .record-list { border-top: 1px solid var(--line); }
+  .record { display: grid; grid-template-columns: 170px 1fr; gap: 32px; padding: 26px 0; border-bottom: 1px solid var(--line); }
+  .record .date { font-size: 11px; font-weight: 700; color: var(--muted); }
+  .record .co { font-weight: 700; color: var(--navy); font-size: 13.5px; line-height: 1.6; }
+  .record .co small { display: block; font-size: 10.5px; color: var(--muted); font-weight: 500; margin-top: 4px; }
+  .record h3 { font-size: 14.5px; color: var(--navy); margin: 0 0 6px; line-height: 1.6; }
+  .record .meta { font-size: 11.5px; color: var(--muted); margin: 0 0 6px; line-height: 1.8; }
+  .record .body { font-size: 13.5px; margin: 0; }
+  @media (max-width: 720px) { .record { grid-template-columns: 1fr; gap: 8px; } }
+
+  /* ---------- ⑤ Financials ---------- */
+  .financials { background: var(--sky); }
+  .fin-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 24px; }
+  .panel { background: var(--white); border-radius: 14px; padding: 26px 28px; box-shadow: 0 2px 10px rgba(15,31,61,.06); }
+  .panel h3 { font-size: 16px; color: var(--ink); margin: 0; line-height: 1.5; }
+  .panel .sub { font-size: 12px; color: var(--muted); margin: 2px 0 20px; }
+  .kpis { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-bottom: 18px; }
+  .kpi { background: var(--sky); border-radius: 10px; border-top: 3px solid var(--ink); padding: 12px 16px; }
+  .kpi.fc { border-top-color: var(--blue-2); background: var(--sky-2); }
+  .kpi .l { font-size: 11.5px; color: var(--muted); }
+  .kpi .v { font-family: var(--mono); font-weight: 700; font-size: 26px; color: var(--ink); line-height: 1.3; }
+  .kpi .v em { font-style: normal; font-family: "Noto Sans JP", sans-serif; font-size: 20px; }
+  .kpi .op { font-size: 12px; color: var(--blue); font-weight: 700; }
+  .legend { display: flex; gap: 16px; justify-content: flex-end; font-size: 11.5px; color: var(--ink); font-weight: 500; }
+  .legend i { display: inline-block; width: 12px; height: 12px; margin-right: 5px; vertical-align: -1px; }
+  #revChart { width: 100%; height: auto; display: block; }
+  #revChart text { font-family: "Noto Sans JP", sans-serif; }
+  .chart-tip {
+    position: absolute; pointer-events: none; background: var(--ink); color: #fff; font-size: 12px;
+    padding: 6px 10px; border-radius: 6px; line-height: 1.6; white-space: nowrap; opacity: 0; transition: opacity .12s;
+  }
+  .chart-box { position: relative; }
+  .fin-note { font-size: 11px; color: var(--muted); margin: 10px 0 0; }
+  .donut-box { display: flex; justify-content: center; margin: 8px 0 16px; }
+  .seg-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .seg-table th { font-size: 11.5px; font-weight: 500; color: var(--muted); text-align: left; padding: 6px 0; border-bottom: 1px solid var(--line); }
+  .seg-table th.r, .seg-table td.r { text-align: right; }
+  .seg-table td { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .seg-table td.num { font-family: var(--mono); white-space: nowrap; padding-left: 12px; }
+  .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 8px; }
+  @media (max-width: 900px) { .fin-grid { grid-template-columns: 1fr; } }
+
+  /* ---------- Flow ---------- */
+  .flow { padding-bottom: 40px; }
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; position: relative; }
+  .steps::before { content: ""; position: absolute; left: 20px; right: 0; top: 20px; border-top: 2px solid var(--line); }
+  .step { position: relative; }
+  .step .n {
+    width: 40px; height: 40px; border-radius: 50%; background: var(--navy); color: #fff;
+    font-weight: 700; display: flex; align-items: center; justify-content: center; font-size: 14px;
+    box-shadow: 0 0 0 5px var(--cream);
+  }
+  .step h3 { font-size: 15.5px; color: #222; margin: 18px 0 8px; }
+  .step p { font-size: 13.5px; color: var(--muted); margin: 0; }
+  @media (max-width: 820px) { .steps { grid-template-columns: 1fr 1fr; } .steps::before { display: none; } }
+  @media (max-width: 520px) { .steps { grid-template-columns: 1fr; } }
+
+  /* ---------- ⑥ Contact ---------- */
+  .contact-grid { display: grid; grid-template-columns: 1fr 260px; gap: 40px; align-items: start; }
+  .form-card { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 32px 36px 40px; }
+  .field { margin-bottom: 26px; }
+  .field > label, .field > .lbl { display: block; font-size: 14px; margin-bottom: 8px; color: var(--text); }
+  .req, .opt { display: inline-block; font-size: 10px; font-weight: 700; padding: 0 7px; border-radius: 999px; margin-left: 6px; line-height: 18px; vertical-align: 1px; }
+  .req { background: var(--navy); color: #fff; }
+  .opt { border: 1px solid #555; color: #444; }
+  .help { font-size: 13px; color: var(--muted); margin: 8px 0 0; line-height: 1.8; }
+  input[type=text], input[type=email], input[type=tel], select, textarea {
+    width: 100%; font: inherit; font-size: 15px; padding: 13px 14px; border: 1px solid #999; border-radius: 8px; background: #fff; color: var(--text);
+  }
+  input:focus, select:focus, textarea:focus { outline: 2px solid rgba(29,87,196,.35); border-color: var(--blue); }
+  textarea { min-height: 180px; resize: vertical; }
+  .choices { display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 13.5px; }
+  .choices label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+  .choices input { width: 16px; height: 16px; accent-color: var(--navy); margin: 0; }
+  .privacy-box { background: var(--cream-2); border: 1px solid #e0ddd2; border-radius: 12px; padding: 20px 22px; margin: 10px 0 22px; font-size: 13.5px; }
+  .privacy-box h4 { color: var(--navy); margin: 0 0 8px; font-size: 14.5px; }
+  .privacy-box p { margin: 0 0 6px; }
+  .agree { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 14px; color: var(--ink); margin-bottom: 28px; cursor: pointer; }
+  .agree input { width: 20px; height: 20px; accent-color: var(--navy); margin: 0; }
+  .submit {
+    display: block; margin: 0 auto; width: 100%; max-width: 280px; padding: 16px; border: 0; border-radius: 6px;
+    background: var(--navy); color: #fff; font: inherit; font-weight: 700; font-size: 15px; cursor: pointer; transition: .2s;
+  }
+  .submit:disabled { background: #8a86ae; cursor: not-allowed; }
+  .form-msg { text-align: center; font-size: 13px; margin-top: 14px; min-height: 1em; }
+  .form-msg.err { color: #b3261e; }
+  .side-block { border-top: 2px solid var(--ink); padding-top: 18px; margin-bottom: 36px; }
+  .side-block h3 { font-size: 14px; color: var(--ink); margin: 0 0 10px; }
+  .side-block ul { list-style: none; padding: 0; margin: 0; }
+  .side-block li { font-size: 12.5px; padding: 10px 0 10px 16px; position: relative; border-bottom: 1px solid var(--line); line-height: 1.8; }
+  .side-block li::before { content: ""; position: absolute; left: 2px; top: 18px; width: 6px; height: 6px; background: var(--ink); }
+  .side-block .mail { font-weight: 700; color: var(--ink); font-size: 14px; }
+  .side-block p { font-size: 12.5px; margin: 6px 0 0; }
+  @media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; } .form-card { padding: 26px 20px 32px; } }
+
+  /* ---------- Footer ---------- */
+  .site-footer { background: var(--white); border-top: 1px solid var(--line); padding: 48px 0 28px; font-size: 12px; }
+  .ft-grid { display: grid; grid-template-columns: 1.4fr repeat(4, 1fr); gap: 24px; }
+  .ft-grid h4 { font-size: 12px; color: var(--ink); margin: 0 0 12px; }
+  .ft-grid ul { list-style: none; padding: 0; margin: 0; }
+  .ft-grid li { margin-bottom: 10px; }
+  .ft-grid a { text-decoration: none; color: #444; }
+  .ft-grid a:hover { color: var(--blue); }
+  .ft-tag { color: var(--muted); font-size: 11px; margin-top: 10px; }
+  .ft-banner { background: var(--cream-2); border-radius: 8px; padding: 12px 16px; margin: 32px 0 24px; font-size: 11.5px; }
+  .ft-banner b { color: var(--ink); margin-right: 10px; }
+  .ft-banner a { color: var(--ink); font-weight: 700; }
+  .ft-corp { border-top: 1px solid var(--line); padding-top: 20px; color: var(--muted); font-size: 11px; line-height: 1.9; }
+  .ft-corp .ci { font-weight: 700; color: #111; font-size: 17px; margin-bottom: 12px; display: flex; align-items: center; gap: 6px; }
+  @media (max-width: 900px) { .ft-grid { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7.5A9 9 0 1 0 20 16.5" fill="none" stroke="#1d57c4" stroke-width="4" stroke-linecap="round"/><path d="M12 12h8" stroke="#0f1f3d" stroke-width="4" stroke-linecap="round"/></svg>
+      Confidence Games
+    </a>
+    <nav class="gnav" aria-label="グローバルナビゲーション">
+      <a href="/jobs/">求人を探す</a>
+      <a href="/jobs/occupation/">職種から探す</a>
+      <a href="/column/">コラム</a>
+      <a href="/service/">サービス</a>
+      <a href="/company-recruit/">採用をご検討の企業様へ</a>
+      <a href="/company/">運営会社</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- ① ヒーロー -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="パンくずリスト"><a href="/">トップ</a><span>›</span>M&amp;A・資本業務提携のご相談</nav>
+      <div style="padding-top:48px">
+        <h1>ゲーム・エンタメで築いた事業基盤を、<br>ともに次の成長へ。</h1>
+        <p>コンフィデンス・インターワークスは、ゲーム・エンタメ業界の人材派遣から事業を広げ、2023年からは合併と株式取得で5件のグループインを行ってきました。株式譲渡・事業承継・資本業務提携のご相談を、経営者様とM&amp;A仲介会社・FA様から承ります。検討前の情報交換だけでも構いません。</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="#contact" data-role="owner">経営者・売主様のご相談</a>
+          <a class="btn btn-outline" href="#contact" data-role="advisor">仲介会社・FA様のお問い合わせ</a>
+        </div>
+      </div>
+      <dl class="hero-facts">
+        <div><dt>上場市場</dt><dd>東証グロース（証券コード 7374）</dd></div>
+        <div><dt>連結売上高（2026年3月期）</dt><dd>99.7億円（前期比 +18.8%）</dd></div>
+        <div><dt>2023年以降のグループイン</dt><dd>合併・株式取得で5件。ほかに事業承継<br>1件を予定</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ② ご相談をお受けする領域 -->
+  <section class="areas" id="areas">
+    <div class="wrap">
+      <h2 class="sec-title">ご相談をお受けする領域</h2>
+      <p class="sec-lead">これまでと同じ3つの事業で、同じ業界を深める会社と、隣の領域へ広げる会社の両方を検討しています。</p>
+      <table>
+        <thead><tr><th>事業軸</th><th>既存・同業の領域</th><th>周辺・拡張の領域</th><th>これまでの例</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>人材派遣・フリーランス</td>
+            <td data-label="既存・同業の領域">ゲーム・エンタメ業界のクリエイター・<br>開発職・プランナーなどの派遣、<br>フリーランスのマッチング</td>
+            <td data-label="周辺・拡張の領域">IT・Web・DX・<br>デジタルマーケティング・映像などの<br>専門人材の派遣、SES</td>
+            <td data-label="これまでの例">レッツアイ（Web・<br>クリエイティブ職）、<br>ピアズのSES事業<br>（IT・Web）</td>
+          </tr>
+          <tr>
+            <td>人材紹介</td>
+            <td data-label="既存・同業の領域">ゲーム開発職・クリエイティブ職・<br>エンジニア・マーケターなど<br>専門職の人材紹介</td>
+            <td data-label="周辺・拡張の領域">特定の業界や希少な職種に強い、<br>特化型の人材紹介</td>
+            <td data-label="これまでの例">プロタゴニスト<br>（Web3.0）、<br>インターワークス<br>（人材紹介・<br>採用支援）</td>
+          </tr>
+          <tr>
+            <td>受託・メディア</td>
+            <td data-label="既存・同業の領域">ゲームの企画・開発・運営、Web制作、<br>映像・番組制作、デジタルマーケティング</td>
+            <td data-label="周辺・拡張の領域">業界特化の求人メディア、採用代行<br>（RPO）、HR関連のSaaS</td>
+            <td data-label="これまでの例">BRAISE・ジーズ・<br>コーポレーション<br>（映像）、flaggs<br>（ゲーム開発）、<br>インターワークス<br>（求人メディア）</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ③ シナジー -->
+  <section class="synergy" id="synergy">
+    <div class="wrap">
+      <h2 class="sec-title">CIWの強みと、協業で見込める事業シナジー</h2>
+      <p class="sec-lead">CIWが築き上げた事業資産と貴社の専門性を掛け合わせることで生まれる具体的な価値。各項目を選択すると、連携のポイントを確認できます。</p>
+      <div class="syn-grid">
+        <div class="syn-col left">
+          <h3><span class="pill pill-ink">CIWの強み</span></h3>
+          <button type="button" class="syn-card is-active" data-pair="1" aria-pressed="true">
+            <div class="tag">STRENGTH 01 | <b>市場ポジション</b></div>
+            <div class="ttl">ゲーム業界向け人材派遣市場でシェアトップクラスの地位を確立</div>
+            <div class="desc">業界に精通したコーディネーターと実績により、圧倒的なブランド認知と信頼を保有</div>
+          </button>
+          <button type="button" class="syn-card" data-pair="2" aria-pressed="false">
+            <div class="tag">STRENGTH 02 | <b>オペレーション力</b></div>
+            <div class="ttl">組織力・オペレーション力でマッチング総数を最大化</div>
+            <div class="desc">無期雇用派遣を軸とした定着・キャリア支援と、再現性あるKPI管理体制が強みの源泉</div>
+          </button>
+          <button type="button" class="syn-card" data-pair="3" aria-pressed="false">
+            <div class="tag">STRENGTH 03 | <b>強固な顧客網</b></div>
+            <div class="ttl">1,000社を超える取引社数と幅広い取引先業界・顧客網</div>
+            <div class="desc">大手ゲーム・エンタメ企業を中心に、IT・Web・製造・映像など多様な業界と取引実績</div>
+          </button>
+        </div>
+        <div class="syn-core">
+          <div class="core-circle">
+            <small>CIW GROWTH ENGINE</small>
+            <strong>CIWグロース<br>エンジン</strong>
+            <span>強みの掛け合わせ</span>
+          </div>
+        </div>
+        <div class="syn-col right">
+          <h3><span class="pill pill-blue">協業で見込める事業シナジー</span></h3>
+          <button type="button" class="syn-card is-active" data-pair="1" aria-pressed="true">
+            <div class="tag">SYNERGY 01 | <b>トップライン拡大</b></div>
+            <div class="ttl">相互クロスセルによる売上拡大</div>
+            <div class="desc">貴社の顧客基盤へ相互アプローチし、派遣・紹介・受託の複合提案で受注機会とLTVを拡大</div>
+          </button>
+          <button type="button" class="syn-card" data-pair="2" aria-pressed="false">
+            <div class="tag">SYNERGY 02 | <b>生産性・収益性向上</b></div>
+            <div class="ttl">組織力・オペレーションノウハウ共有</div>
+            <div class="desc">KPI・プロセス管理の強化と採用ノウハウの共有により、組織全体の生産性を飛躍的に向上</div>
+          </button>
+          <button type="button" class="syn-card" data-pair="3" aria-pressed="false">
+            <div class="tag">SYNERGY 03 | <b>コア業務への集中</b></div>
+            <div class="ttl">バックオフィス業務一元管理</div>
+            <div class="desc">経理・法務・労務・情報システム等の管理業務を統合支援し、貴社が営業・コア業務に集中できる環境を実現</div>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ④ グループインの実績 -->
+  <section class="records" id="record">
+    <div class="wrap">
+      <h2 class="sec-title">グループインの実績</h2>
+      <p class="sec-lead">2023年からのグループインと、それぞれの会社と組んだ理由です。いずれも当社の適時開示にもとづきます。</p>
+      <div class="record-list">
+        <article class="record">
+          <div><div class="date">2023年8月</div><div class="co">株式会社インターワークス</div></div>
+          <div>
+            <h3>吸収合併。商号を現在の社名に変更</h3>
+            <p class="meta">1991年設立。メディア＆ソリューション・人材紹介・採用支援。売上高 28.6億円（2023年3月期・単体）</p>
+            <p class="body">人材サービスの領域を広げてクロスセルで伸ばすこと、メディア事業を強めること、管理コストを下げることを目的に統合しました。2026年10月の会社分割で、人材紹介・採用支援は株式会社アイ・クラッチ、メディア＆ソリューションは株式会社インターワークスが引き継いでいます。</p>
+          </div>
+        </article>
+        <article class="record">
+          <div><div class="date">2024年2月</div><div class="co">株式会社プロタゴニスト</div></div>
+          <div>
+            <h3>2023年1月に出資（10.13%）、追加取得で80.47%を保有し連結子会社化</h3>
+            <p class="meta">2020年設立。Web3.0業界向けの人材サービス</p>
+            <p class="body">ゲーム業界と親和性の高いWeb3.0業界に進むために出資し、両社の顧客網と人材データベースの組み合わせをさらに進めるため、連結子会社にしました。</p>
+          </div>
+        </article>
+        <article class="record">
+          <div><div class="date">2025年4月</div><div class="co">株式会社レッツアイ</div></div>
+          <div>
+            <h3>全株式を取得し連結子会社化</h3>
+            <p class="meta">2009年設立。大阪市。Web・クリエイティブ職の人材派遣・人材紹介、Web広告の運用代行。売上高 3.1億円（2024年8月期）</p>
+            <p class="body">Web業界に進むため、レッツアイのWeb人材を集める力と、当社の顧客開拓の力を組み合わせました。関西で培ったレッツアイの知見は、首都圏が中心の当社の市場にも生かします。</p>
+          </div>
+        </article>
+        <article class="record">
+          <div><div class="date">2025年7月</div><div class="co">株式会社BRAISE<small>子会社の株式会社ジーズ・<br>コーポレーションを含む</small></div></div>
+          <div>
+            <h3>全株式を取得し連結子会社化（ジーズ・コーポレーションは孫会社）</h3>
+            <p class="meta">BRAISE：2011年設立。テレビ番組の企画・制作、編集スタジオの運営など。売上高 8.0億円（2024年11月期）<br>ジーズ・コーポレーション：1991年設立。番組・企業PV・Web動画の制作。売上高 8.5億円（2025年3月期）</p>
+            <p class="body">ゲーム・エンタメと親和性が高く、人材の交流も見込める映像制作業界に進むためです。当社の大手企業との取引を通じて、企業向け動画の仕事を広げます。</p>
+          </div>
+        </article>
+        <article class="record">
+          <div><div class="date">2026年10月</div><div class="co">株式会社flaggs</div></div>
+          <div>
+            <h3>株式の70.0%を取得し連結子会社化</h3>
+            <p class="meta">2015年設立。ゲームの企画・開発・運営。売上高 2.9億円（2025年9月期）</p>
+            <p class="body">当社の顧客網と人材のつながりで、flaggsの開発体制を強めます。当社グループのクリエイターが自社コンテンツの企画・開発に携われる場にもなり、将来はクライアントのIPを使ったゲーム開発の協業も考えています。</p>
+          </div>
+        </article>
+        <article class="record">
+          <div><div class="date">2027年1月（予定）</div><div class="co">株式会社ピアズのSES事業</div></div>
+          <div>
+            <h3>簡易吸収分割により当社が承継（予定）</h3>
+            <p class="meta">Java系・組込み系・RPAなどの開発人材を中心とするSES事業。売上高 8.8億円（2026年9月期）</p>
+            <p class="body">ゲーム・エンタメに続く「IT・Web」の領域で、ピアズの開発人材と育成の仕組みに当社の派遣の営業力を合わせ、稼働人数と収益を増やします。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑤ 売上高・営業利益の推移 -->
+  <section class="financials" id="financials">
+    <div class="wrap">
+      <h2 class="sec-title">売上高・営業利益の推移</h2>
+      <p class="sec-lead">創業から2027年3月期（予想）までの業績の推移と、2026年3月期の事業別売上高構成比です。</p>
+      <div class="fin-grid">
+        <div class="panel">
+          <h3>売上高・営業利益の推移（単位：億円）</h3>
+          <p class="sub">2015年3月期〜2026年3月期実績、2027年3月期予想</p>
+          <div class="kpis">
+            <div class="kpi"><div class="l">2026年3月期 実績</div><div class="v">99.7<em>億円</em></div><div class="op">営利 12.8億円</div></div>
+            <div class="kpi fc"><div class="l">2027年3月期 予想</div><div class="v">115.0<em>億円</em></div><div class="op">営利 14.6億円</div></div>
+          </div>
+          <div class="legend"><span><i style="background:var(--blue)"></i>営業利益（億円）</span><span><i style="background:var(--ink)"></i>売上高（億円）</span></div>
+          <div class="chart-box">
+            <svg id="revChart" viewBox="0 0 640 380" role="img" aria-label="売上高・営業利益の推移グラフ（2015年3月期〜2027年3月期予想）"></svg>
+            <div class="chart-tip" id="chartTip"></div>
+          </div>
+          <p class="fin-note">※ 2027年3月期は会社予想です。</p>
+        </div>
+        <div class="panel">
+          <h3>事業別売上高構成比（2026年3月期実績）</h3>
+          <p class="sub">連結売上高 99.7億円（9,970百万円）のセグメント内訳</p>
+          <div class="donut-box"><svg id="donut" width="220" height="220" viewBox="0 0 220 220" role="img" aria-label="事業別売上高構成比のドーナツグラフ"></svg></div>
+          <table class="seg-table">
+            <thead><tr><th>事業セグメント</th><th class="r">売上高</th><th class="r">構成比</th></tr></thead>
+            <tbody id="segRows"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ご相談からグループインまで -->
+  <section class="flow" id="flow">
+    <div class="wrap">
+      <h2 class="sec-title">ご相談からグループインまで</h2>
+      <p class="sec-lead">ご相談の内容は、当社のM&amp;A担当の限られた者だけが扱います。</p>
+      <ol class="steps" style="list-style:none;padding:0;margin:0">
+        <li class="step"><div class="n">1</div><h3>ご相談・情報交換</h3><p>事業の内容と今後のお考えを伺います。社名を伏せたままでも構いません。</p></li>
+        <li class="step"><div class="n">2</div><h3>秘密保持契約と資料のご提供</h3><p>秘密保持契約を結んだうえで、検討に必要な資料をご提供いただきます。</p></li>
+        <li class="step"><div class="n">3</div><h3>基本合意・調査</h3><p>条件の大枠を合意し、事業・財務・法務の調査（デューデリジェンス）を行います。</p></li>
+        <li class="step"><div class="n">4</div><h3>最終契約・グループイン</h3><p>最終契約を結び、グループに加わった後の体制を一緒に決めます。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ⑥ ご相談・お問い合わせ -->
+  <section class="contact" id="contact" style="padding-top:40px">
+    <div class="wrap">
+      <h2 class="sec-title">ご相談・お問い合わせ</h2>
+      <p class="sec-lead">株式会社コンフィデンス・インターワークス FP&amp;A本部 M&amp;A担当が、直接承ります。社名を伏せたまま、検討前の情報交換からお受けします。</p>
+      <div class="contact-grid">
+        <form class="form-card" id="maForm" novalidate>
+          <div class="field">
+            <span class="lbl">ご立場<span class="req">必須</span></span>
+            <div class="choices">
+              <label><input type="radio" name="role" value="経営者・売主様" checked> 経営者・売主様</label>
+              <label><input type="radio" name="role" value="仲介会社・FA様"> 仲介会社・FA様</label>
+            </div>
+          </div>
+          <div class="field">
+            <span class="lbl">ご相談の種類<span class="opt">任意</span></span>
+            <div class="choices">
+              <label><input type="checkbox" name="kind" value="株式譲渡"> 株式譲渡</label>
+              <label><input type="checkbox" name="kind" value="事業承継"> 事業承継</label>
+              <label><input type="checkbox" name="kind" value="資本業務提携"> 資本業務提携</label>
+              <label><input type="checkbox" name="kind" value="事業の一部の譲渡"> 事業の一部の譲渡</label>
+              <label><input type="checkbox" name="kind" value="まずは情報交換"> まずは情報交換</label>
+              <label><input type="checkbox" name="kind" value="案件のご紹介"> 案件のご紹介</label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="industry">業種<span class="req">必須</span></label>
+            <select id="industry" name="industry" required>
+              <option value="">選択してください</option>
+              <option>ゲーム（企画・開発・運営）</option>
+              <option>エンタメ・映像・番組制作</option>
+              <option>人材派遣・SES・フリーランス支援</option>
+              <option>人材紹介・採用支援（RPO）</option>
+              <option>求人メディア・HR関連SaaS</option>
+              <option>IT・Web・DX</option>
+              <option>デジタルマーケティング・広告</option>
+              <option>その他</option>
+            </select>
+            <p class="help">仲介会社・FA様は、ご紹介いただく案件の業種をお選びください。</p>
+          </div>
+          <div class="field">
+            <label for="company">会社名<span class="opt">任意</span></label>
+            <input type="text" id="company" name="company" autocomplete="organization">
+            <p class="help">社名を伏せたままでもご相談いただけます。仲介会社・FA様は、貴社名をご記入ください。</p>
+          </div>
+          <div class="field">
+            <label for="name">お名前<span class="req">必須</span></label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="title">役職<span class="opt">任意</span></label>
+            <input type="text" id="title" name="title" autocomplete="organization-title">
+          </div>
+          <div class="field">
+            <label for="email">メールアドレス<span class="req">必須</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+            <p class="help">ご連絡はこのアドレスにお送りします。</p>
+          </div>
+          <div class="field">
+            <label for="tel">電話番号<span class="opt">任意</span></label>
+            <input type="tel" id="tel" name="tel" autocomplete="tel">
+          </div>
+          <div class="field">
+            <span class="lbl">ご希望の連絡方法<span class="opt">任意</span></span>
+            <div class="choices">
+              <label><input type="checkbox" name="method" value="メール"> メール</label>
+              <label><input type="checkbox" name="method" value="電話"> 電話</label>
+              <label><input type="checkbox" name="method" value="オンライン面談"> オンライン面談</label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">ご相談の内容<span class="req">必須</span></label>
+            <textarea id="message" name="message" required></textarea>
+            <p class="help">事業の内容、売上高の規模、本社の所在地、お考えの時期などを、差し支えない範囲でお書きください。仲介会社・FA様は案件の概要をお書きください（ノンネームシートは、ご返信のメールでお送りください）。</p>
+          </div>
+          <div class="privacy-box">
+            <h4>お預かりする情報の取扱い</h4>
+            <p>ご入力いただいた内容は、このご相談への回答とご連絡のためにだけ使い、当社のM&amp;A担当の限られた者だけが扱います。取扱いの詳細は、運営会社の<a href="/privacy/">プライバシーポリシー</a>をご確認ください。</p>
+            <p>※ 求職中の方のご相談は、このフォームではお受けしていません。</p>
+          </div>
+          <label class="agree"><input type="checkbox" id="agree"> <span><a href="/privacy/">プライバシーポリシー</a>内「個人情報の取扱いについて」に同意する<span class="req">必須</span></span></label>
+          <button type="submit" class="submit" id="submitBtn" disabled>送信する</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+
+        <aside>
+          <div class="side-block">
+            <h3>ご相談の前に</h3>
+            <ul>
+              <li>秘密保持契約を結ぶ前の段階から、お話を伺います。</li>
+              <li>社名を伏せたまま、業種と規模だけのご相談でも構いません。</li>
+              <li>ご相談の内容は、当社のM&amp;A担当の限られた者だけが扱います。</li>
+            </ul>
+          </div>
+          <div class="side-block">
+            <h3>メールで直接ご連絡</h3>
+            <a class="mail" href="mailto:info-ma@ciw.jp">info-ma@ciw.jp</a>
+            <p>件名に「経営者・売主様」または「仲介会社・FA様」とお書きください。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="ft-grid">
+      <div>
+        <a class="logo" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7.5A9 9 0 1 0 20 16.5" fill="none" stroke="#1d57c4" stroke-width="4" stroke-linecap="round"/><path d="M12 12h8" stroke="#0f1f3d" stroke-width="4" stroke-linecap="round"/></svg>Confidence Games</a>
+        <p class="ft-tag">ゲーム・エンタメ業界に特化した<br>転職エージェント</p>
+      </div>
+      <div><h4>求職者の方</h4><ul><li><a href="/jobs/">求人を探す</a></li><li><a href="/jobs/occupation/">職種から探す</a></li><li><a href="/jobs/area/">勤務地から探す</a></li><li><a href="/service/">サービスのご案内</a></li><li><a href="/career-consultation/">キャリア相談</a></li></ul></div>
+      <div><h4>企業・団体の方</h4><ul><li><a href="/company-recruit/">採用をご検討の企業様へ</a></li><li><a href="/outplacement/">再就職支援</a></li><li><a href="/outsourcing/">外注先のご紹介</a></li><li><a href="/projects/">外注案件のご紹介</a></li><li><a href="/contact/">企業・団体のお問い合わせ</a></li></ul></div>
+      <div><h4>コラム</h4><ul><li><a href="/column/">コラム一覧</a></li><li><a href="/column/career/">キャリア戦略</a></li><li><a href="/column/guide/">職種ガイド</a></li><li><a href="/column/knowhow/">転職ノウハウ</a></li></ul></div>
+      <div><h4>運営情報</h4><ul><li><a href="/company/">運営会社</a></li><li><a href="/terms/">利用規約</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/privacy/joint-use/">個人情報の共同利用</a></li></ul></div>
+    </div>
+    <div class="ft-banner"><b>派遣という働き方をご希望の方へ</b>姉妹サービス <a href="#" target="_blank" rel="noopener">Confidence Creator↗</a> は、ゲーム・エンタメ業界のクリエイター職に向けた自社雇用の派遣サービスです。</div>
+    <div class="ft-corp">
+      <div class="ci">Confidence Interworks</div>
+      運営：株式会社コンフィデンス・インターワークス（東証グロース上場）<br>
+      職業紹介事業者：株式会社コンフィデンス・インターワークス（有料職業紹介事業許可番号：13-ユ-306789／労働者派遣事業許可番号：派13-305745）<br>
+      <span style="display:block;margin-top:10px">© 2026 CONFIDENCE INTERWORKS GROUP</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ---------- ③ シナジー：強みとシナジーの連動 ---------- */
+(function () {
+  const cards = document.querySelectorAll('.syn-card');
+  cards.forEach(c => c.addEventListener('click', () => {
+    const p = c.dataset.pair;
+    cards.forEach(x => {
+      const on = x.dataset.pair === p;
+      x.classList.toggle('is-active', on);
+      x.setAttribute('aria-pressed', on);
+    });
+  }));
+})();
+
+/* ---------- ⑤ 業績データ ----------
+   2026年3月期実績・2027年3月期予想は確定値。
+   2015年3月期〜2025年3月期は現行サイトのグラフから読み取った概算値のため、
+   公開前に決算資料（別資料）の数値で差し替えてください。 */
+const FIN = [
+  { fy: '15.3', sales: 0.2,  op: null },
+  { fy: '16.3', sales: 1.0,  op: null },
+  { fy: '17.3', sales: 4.4,  op: 1.4 },
+  { fy: '18.3', sales: 10.7, op: 0.6 },
+  { fy: '19.3', sales: 19.2, op: 1.6 },
+  { fy: '20.3', sales: 25.5, op: 3.4 },
+  { fy: '21.3', sales: 35.1, op: 6.0 },
+  { fy: '22.3', sales: 44.0, op: 7.4 },
+  { fy: '23.3', sales: 51.3, op: 9.2 },
+  { fy: '24.3', sales: 74.3, op: 12.0 },
+  { fy: '25.3', sales: 83.9, op: 12.9 },
+  { fy: '26.3', sales: 99.7, op: 12.8 },
+  { fy: '27.3(予)', sales: 115.0, op: 14.6, forecast: true }
+];
+const SEGMENTS = [
+  { name: 'HRソリューション事業（派遣・受託）', value: 6937, color: '#0f1f3d' },
+  { name: 'メディア＆ソリューション事業',       value: 1563, color: '#1d57c4' },
+  { name: 'HRソリューション事業（人材紹介）',   value: 1482, color: '#2a7fcf' }
+];
+
+(function drawRevenueChart() {
+  const svg = document.getElementById('revChart');
+  const tip = document.getElementById('chartTip');
+  const NS = 'http://www.w3.org/2000/svg';
+  const W = 640, H = 380, L = 48, R = 44, T = 16, B = 46;
+  const pw = W - L - R, ph = H - T - B;
+  const maxS = 140, maxO = 20;
+  const el = (n, a, txt) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); if (txt != null) e.textContent = txt; svg.appendChild(e); return e; };
+  const ys = v => T + ph - (v / maxS) * ph;
+  const yo = v => T + ph - (v / maxO) * ph;
+
+  for (let i = 0; i <= 7; i++) {
+    const v = i * 20, y = ys(v);
+    el('line', { x1: L, x2: W - R, y1: y, y2: y, stroke: '#e9edf3' });
+    el('text', { x: L - 8, y: y + 4, 'text-anchor': 'end', 'font-size': 11, fill: '#555' }, v + '億');
+  }
+  for (let v = 0; v <= maxO; v += 2) {
+    el('text', { x: W - R + 8, y: yo(v) + 4, 'font-size': 11, fill: '#1d57c4' }, v + '億');
+  }
+  const step = pw / FIN.length, bw = step * 0.62;
+  const pts = [];
+  FIN.forEach((d, i) => {
+    const cx = L + step * i + step / 2;
+    const y = ys(d.sales);
+    const bar = el('rect', { x: cx - bw / 2, y, width: bw, height: T + ph - y, rx: 4, fill: d.forecast ? '#2a7fcf' : '#0f1f3d' });
+    el('text', { x: cx, y: H - B + 18, 'text-anchor': 'end', 'font-size': 10.5, fill: '#555', transform: `rotate(-30 ${cx} ${H - B + 18})` }, d.fy);
+    if (d.op != null) pts.push([cx, yo(d.op), d]);
+    const hit = el('rect', { x: cx - step / 2, y: T, width: step, height: ph, fill: 'transparent' });
+    hit.addEventListener('mousemove', ev => {
+      const box = svg.getBoundingClientRect();
+      tip.innerHTML = `<b>${d.fy.replace('(予)', '')}期${d.forecast ? '（予想）' : ''}</b><br>売上高 ${d.sales.toFixed(1)}億円` + (d.op != null ? `<br>営業利益 ${d.op.toFixed(1)}億円` : '');
+      tip.style.opacity = 1;
+      const x = (cx / W) * box.width, top = (y / H) * box.height;
+      tip.style.left = Math.min(Math.max(x - 60, 0), box.width - 140) + 'px';
+      tip.style.top = Math.max(top - 70, 0) + 'px';
+      bar.setAttribute('opacity', .8);
+    });
+    hit.addEventListener('mouseleave', () => { tip.style.opacity = 0; bar.setAttribute('opacity', 1); });
+  });
+  el('polyline', { points: pts.map(p => p[0] + ',' + p[1]).join(' '), fill: 'none', stroke: '#1d57c4', 'stroke-width': 2.5, 'pointer-events': 'none' });
+  pts.forEach(p => el('circle', { cx: p[0], cy: p[1], r: 4.5, fill: '#1d57c4', stroke: '#fff', 'stroke-width': 1.5, 'pointer-events': 'none' }));
+})();
+
+(function drawDonut() {
+  const svg = document.getElementById('donut');
+  const NS = 'http://www.w3.org/2000/svg';
+  const total = SEGMENTS.reduce((s, x) => s + x.value, 0);
+  const cx = 110, cy = 110, r = 84, sw = 30, C = 2 * Math.PI * r;
+  let off = 0;
+  SEGMENTS.forEach(s => {
+    const len = s.value / total * C;
+    const c = document.createElementNS(NS, 'circle');
+    Object.entries({ cx, cy, r, fill: 'none', stroke: s.color, 'stroke-width': sw,
+      'stroke-dasharray': `${len - 1.5} ${C - len + 1.5}`, 'stroke-dashoffset': -off,
+      transform: `rotate(-90 ${cx} ${cy})` }).forEach(([k, v]) => c.setAttribute(k, v));
+    svg.appendChild(c);
+    off += len;
+  });
+  document.getElementById('segRows').innerHTML = SEGMENTS.map(s =>
+    `<tr><td><span class="dot" style="background:${s.color}"></span>${s.name}</td>` +
+    `<td class="r num">${s.value.toLocaleString()}百万円</td>` +
+    `<td class="r num">${(s.value / total * 100).toFixed(1)}%</td></tr>`).join('');
+})();
+
+/* ---------- ⑥ フォーム ----------
+   送信先（API／フォームサービス）は未接続です。接続までは、入力内容を
+   info-ma@ciw.jp 宛のメール作成画面に引き継ぎます。 */
+(function () {
+  const form = document.getElementById('maForm');
+  const agree = document.getElementById('agree');
+  const btn = document.getElementById('submitBtn');
+  const msg = document.getElementById('formMsg');
+  agree.addEventListener('change', () => { btn.disabled = !agree.checked; });
+
+  // ヒーローのボタンから「ご立場」を選んだ状態にする
+  document.querySelectorAll('.hero [data-role]').forEach(a => a.addEventListener('click', () => {
+    const v = a.dataset.role === 'advisor' ? '仲介会社・FA様' : '経営者・売主様';
+    form.querySelector(`input[name=role][value="${v}"]`).checked = true;
+  }));
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    msg.className = 'form-msg';
+    const missing = [];
+    ['industry', 'name', 'email', 'message'].forEach(id => {
+      const f = document.getElementById(id);
+      if (!f.value.trim() || (f.type === 'email' && !f.checkValidity())) missing.push(f.closest('.field').querySelector('label').firstChild.textContent);
+    });
+    if (missing.length) {
+      msg.classList.add('err');
+      msg.textContent = `「${missing.join('」「')}」をご確認ください。`;
+      return;
+    }
+    const fd = new FormData(form);
+    const role = fd.get('role');
+    const lines = [
+      `ご立場：${role}`,
+      `ご相談の種類：${fd.getAll('kind').join('、') || '―'}`,
+      `業種：${fd.get('industry')}`,
+      `会社名：${fd.get('company') || '―'}`,
+      `お名前：${fd.get('name')}`,
+      `役職：${fd.get('title') || '―'}`,
+      `メールアドレス：${fd.get('email')}`,
+      `電話番号：${fd.get('tel') || '―'}`,
+      `ご希望の連絡方法：${fd.getAll('method').join('、') || '―'}`,
+      '', 'ご相談の内容：', fd.get('message')
+    ];
+    location.href = `mailto:info-ma@ciw.jp?subject=${encodeURIComponent('【' + role + '】M&Aのご相談')}&body=${encodeURIComponent(lines.join('\n'))}`;
+    msg.textContent = 'メールソフトが開きます。内容をご確認のうえ送信してください。';
+  });
+})();
+</script>
+</body>
+</html>
